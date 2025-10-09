@@ -17,7 +17,7 @@ Before running this application, make sure you have:
 git clone <repository-url>
 cd dpki_dapp
 ```
-
+ 
 ### 2. Set Up Python Virtual Environment
 ```bash
 # Create virtual environment
